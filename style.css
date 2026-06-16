@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, serif;
+}
+
+body{
+    background:#f5f0ea;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.hero{
+    text-align:center;
+    padding:40px;
+}
+
+.hero img{
+    width:100%;
+    border-radius:20px;
+}
+
+.hero h3{
+    color:#b8924c;
+    margin-top:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#b8924c;
+    margin:20px 0;
+}
+
+.hero p{
+    font-size:18px;
+    color:#555;
+}
+
+.details{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:20px;
+}
+
+.card{
+    background:#faf7f2;
+    border:1px solid #e4d6b8;
+    border-radius:15px;
+    width:220px;
+    padding:20px;
+    text-align:center;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin:30px;
+}
+
+.btn{
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:12px;
+    color:white;
+    font-size:18px;
+}
+
+.location{
+    background:#111827;
+}
+
+.rsvp{
+    background:#b8924c;
+}
+
+.countdown{
+    text-align:center;
+    padding:40px;
+}
+
+.countdown h2{
+    color:#b8924c;
+    margin-bottom:25px;
+}
+
+.timer{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.timer div{
+    background:white;
+    border:1px solid #d8c39c;
+    width:120px;
+    padding:20px;
+    border-radius:15px;
+}
+
+.timer span{
+    font-size:40px;
+    display:block;
+}
+
+.video-section{
+    text-align:center;
+    padding:40px;
+}
+
+.video-section video{
+    width:100%;
+    border-radius:15px;
+}
+
+.qr{
+    text-align:center;
+    padding:30px;
+}
+
+.qr img{
+    width:180px;
+}
+
+footer{
+    background:#111827;
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    padding:25px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+}
